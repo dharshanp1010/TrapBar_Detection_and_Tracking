@@ -1,0 +1,71 @@
+# Virtual environments and Python caches
+.venv*/
+venv/
+env/
+.env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Videos and datasets
+videos/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+annotations/
+dataset/
+dataset_v*/
+
+# Keep only the tracking checkpoint
+*.pt
+*.pth
+*.onnx
+!/models/trapbar_best.pt
+
+# Keep metrics and plots from the three logged detector runs
+/runs/**
+!/runs/obb/
+!/runs/obb/runs/
+!/runs/obb/runs/obb/
+!/runs/obb/runs/obb/trapbar_finetuned/
+!/runs/obb/trapbar_finetuned_v2/
+!/runs/obb/trapbar_finetuned_v3-3/
+!/runs/obb/**/results.csv
+!/runs/obb/**/results.png
+
+# Other project data, outputs and unrelated scripts
+/original_csv/
+/phase_improvement/
+/pose_dataset*/
+/pose_features*/
+/test_predictions/
+/test_all_predictions*/
+/predicted_phases*.csv
+/velocity.csv
+/outputs/
+/feature_extraction.py
+/phase_classification.py
+/pose_analysis.py
+/prepare_pose_dataset.py
+/temporal_model.py
+/test_phase*.py
+/train_temporal_model.py
+/trapbar_rep_counter.py
+
+# Local settings and temporary files
+.vscode/
+.idea/
+*.code-workspace
+.env
+.env.*
+*.tmp
+*.bak
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
